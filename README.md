@@ -72,11 +72,3 @@ This ensures inventory values are mathematically consistent before analysis.
 - GitHub (Version control and documentation)
 
 ---
-
-## Repository Structure
-
-inventory-risk-analysis/
-│
-├── sql/inventory_risk_analysis.sql
-├── dashboard/Inventory_Risk_Analysis_Dashboard.pdf
-└── README.md
